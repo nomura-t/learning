@@ -1,0 +1,8 @@
+[
+  {"lead_id": "L001", "type": "email",   "timestamp": "2024-10-02T10:00:00"},
+  {"lead_id": "L001", "type": "meeting", "timestamp": "2024-10-05 14:30"},
+  {"lead_id": "L002", "type": "call",    "timestamp": "2024/10/03"},
+  {"lead_id": "L003", "type": "email",   "timestamp": ""},
+  {"lead_id": "L004", "type": "demo",    "timestamp": "invalid-ts"},
+  {"lead_id": "",     "type": "email",   "timestamp": "2024-10-06"}
+]

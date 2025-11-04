@@ -1,0 +1,8 @@
+{
+  "model": "gpt-5",
+  "temperature": 0.2,
+  "max_tokens": 2000,
+  "system_prompt_path": "prompts/system.md",
+  "developer_prompt_path": "prompts/developer.md",
+  "task_template_path": "prompts/task_template.md"
+}

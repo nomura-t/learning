@@ -1,0 +1,7 @@
+lead_id,company,email,created_at
+L001,Acme Corp,alice@example.com,2024-10-01
+L002,Bravo Inc,bob@example.com,2024/10/02
+L003,Delta LLC,,2024-10-03 09:30
+L004,Acme Corp,charlie@example.com,invalid-date
+L002,Bravo Inc Duplicate,bob.dup@example.com,2024-10-02T12:00:00
+,NoID Co,nobody@example.com,2024-10-05
